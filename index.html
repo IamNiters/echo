@@ -1,0 +1,575 @@
+<html lang="fr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rencontre Vocale - Anti-Dating App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        /* Smooth fade in */
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+    </style>
+<link id="all-fonts-link-font-geist" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist">.font-geist { font-family: 'Geist', sans-serif !important; }</style><link id="all-fonts-link-font-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-roboto">.font-roboto { font-family: 'Roboto', sans-serif !important; }</style><link id="all-fonts-link-font-montserrat" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-montserrat">.font-montserrat { font-family: 'Montserrat', sans-serif !important; }</style><link id="all-fonts-link-font-poppins" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-poppins">.font-poppins { font-family: 'Poppins', sans-serif !important; }</style><link id="all-fonts-link-font-playfair" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;display=swap"><style id="all-fonts-style-font-playfair">.font-playfair { font-family: 'Playfair Display', serif !important; }</style><link id="all-fonts-link-font-instrument-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-instrument-serif">.font-instrument-serif { font-family: 'Instrument Serif', serif !important; }</style><link id="all-fonts-link-font-merriweather" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&amp;display=swap"><style id="all-fonts-style-font-merriweather">.font-merriweather { font-family: 'Merriweather', serif !important; }</style><link id="all-fonts-link-font-bricolage" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-bricolage">.font-bricolage { font-family: 'Bricolage Grotesque', sans-serif !important; }</style><link id="all-fonts-link-font-jakarta" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-jakarta">.font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif !important; }</style><link id="all-fonts-link-font-manrope" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-manrope">.font-manrope { font-family: 'Manrope', sans-serif !important; }</style><link id="all-fonts-link-font-space-grotesk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-space-grotesk">.font-space-grotesk { font-family: 'Space Grotesk', sans-serif !important; }</style><link id="all-fonts-link-font-work-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-work-sans">.font-work-sans { font-family: 'Work Sans', sans-serif !important; }</style><link id="all-fonts-link-font-pt-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-pt-serif">.font-pt-serif { font-family: 'PT Serif', serif !important; }</style><link id="all-fonts-link-font-geist-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist-mono">.font-geist-mono { font-family: 'Geist Mono', monospace !important; }</style><link id="all-fonts-link-font-space-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-space-mono">.font-space-mono { font-family: 'Space Mono', monospace !important; }</style><link id="all-fonts-link-font-quicksand" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-quicksand">.font-quicksand { font-family: 'Quicksand', sans-serif !important; }</style><link id="all-fonts-link-font-nunito" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-nunito">.font-nunito { font-family: 'Nunito', sans-serif !important; }</style></head>
+<body class="antialiased selection:bg-slate-200 selection:text-slate-900 text-slate-900 bg-[#FBFBFB]">
+
+    <!-- Navigation -->
+    <nav class="fixed z-50 border-b top-0 right-0 left-0 backdrop-blur-md bg-white/70 border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-5 h-5 rounded-full bg-gray-900"></div>
+                <span class="font-semibold tracking-tight text-lg">Echo.</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#manifesto" class="text-sm font-medium text-gray-500 transition-colors hover:text-gray-900">Manifeste</a>
+                <a href="#concept" class="text-sm font-medium text-gray-500 transition-colors hover:text-gray-900">Concept</a>
+                <a href="#matching" class="text-sm font-medium text-gray-500 transition-colors hover:text-gray-900">Affinité</a>
+            </div>
+            <button class="transition-all hover:bg-gray-800 text-sm font-medium text-white bg-gray-900 rounded-full pt-2 pr-5 pb-2 pl-5">
+                Liste d'attente
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="md:pt-52 md:pb-32 text-center max-w-6xl mr-auto ml-auto pt-40 pr-6 pb-24 pl-6 relative">
+        <div class="animate-fade-in opacity-0">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border mb-8 shadow-sm border-gray-200 bg-white">
+                <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                <span class="text-xs font-medium uppercase tracking-wide text-gray-600">Nouveau Paradigme</span>
+            </div>
+            
+            <h1 class="md:text-7xl leading-[1.1] text-5xl font-semibold tracking-tighter mb-8 text-gray-900">
+                Rencontrez quelqu’un <br class="hidden md:block">avant de le voir.
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-500 max-w-2xl mx-auto leading-relaxed font-light mb-12">
+                Un site de rencontre pour jeunes adultes basé sur l’affinité réelle, la voix et les valeurs. Pas de swipe. Pas de photos. Pas de façade.
+            </p>
+
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <button class="md:w-auto transition-all flex gap-2 hover:bg-gray-800 font-medium text-white bg-gray-900 w-full h-12 rounded-full pr-8 pl-8 gap-x-2 gap-y-2 items-center justify-center">
+                    Découvrir une autre manière
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-4 h-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+                <button class="w-full md:w-auto h-12 px-8 rounded-full font-medium transition-all text-gray-600 hover:bg-gray-100">
+                    Lire le manifeste
+                </button>
+            </div>
+        </div>
+    </header><section class="py-24 border-b overflow-hidden relative bg-gray-50 border-gray-200">
+    <!-- Background Gradients -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-gradient-to-b to-transparent pointer-events-none from-white/80"></div>
+    
+    <div class="max-w-6xl mx-auto px-6 relative z-10">
+        <div class="flex flex-col lg:flex-row lg:gap-24 gap-x-16 gap-y-16 items-center">
+            
+            <!-- Text Content -->
+            <div class="flex-1 text-center lg:text-left order-2 lg:order-1">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border mb-6 shadow-sm bg-white border-gray-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle text-emerald-500"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"></path></svg>
+                    <span class="text-xs font-semibold uppercase tracking-wide text-gray-700">Slow Messaging</span>
+                </div>
+                
+                <h2 class="text-3xl md:text-5xl font-semibold tracking-tighter mb-6 leading-[1.1] text-gray-900">
+                    La voix brise la glace mieux qu'un texte.
+                </h2>
+                
+                <p class="text-lg text-gray-500 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+                    Découvrez une interface épurée où chaque interaction compte. Écoutez la voix de votre match avant même de lire son premier message. Une conversation plus naturelle, plus humaine.
+                </p>
+
+                <ul class="space-y-4 text-left max-w-md mx-auto lg:mx-0 mb-8">
+                    <li class="flex items-center gap-3">
+                        <div class="w-6 h-6 rounded-full flex items-center justify-center shrink-0 bg-blue-100 text-blue-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                        </div>
+                        <span class="font-medium text-gray-700">Notes vocales éphémères</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="w-6 h-6 rounded-full flex items-center justify-center shrink-0 bg-gray-100 text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <span class="font-medium text-gray-700">Photos floutées par défaut</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <div class="w-6 h-6 rounded-full flex items-center justify-center shrink-0 bg-gray-100 text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        </div>
+                        <span class="font-medium text-gray-700">Pas de notifications intrusives</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Phone Mockup Animation -->
+            <div class="flex-1 relative w-full max-w-[360px] mx-auto order-1 lg:order-2">
+                <!-- Decorative Elements Behind -->
+                <div class="absolute -right-20 top-20 w-64 h-64 rounded-full blur-3xl animate-pulse bg-blue-400/10"></div>
+                <div class="absolute -left-20 bottom-20 w-64 h-64 rounded-full blur-3xl animate-pulse delay-700 bg-pink-400/10"></div>
+
+                <!-- Phone Device -->
+                <div class="relative rounded-[3rem] p-3 shadow-2xl ring-1 bg-gray-900 shadow-gray-300 ring-gray-900/5">
+                    <!-- Hardware Buttons -->
+                    <div class="absolute top-24 -left-[2px] h-10 w-[2px] rounded-l-lg bg-gray-800"></div>
+                    <div class="absolute top-40 -left-[2px] h-16 w-[2px] rounded-l-lg bg-gray-800"></div>
+                    <div class="absolute top-32 -right-[2px] h-20 w-[2px] rounded-r-lg bg-gray-800"></div>
+
+                    <!-- Screen Container -->
+                    <div class="rounded-[2.5rem] overflow-hidden h-[680px] w-full relative flex flex-col bg-white">
+                        
+                        <!-- Status Bar -->
+                        <div class="h-14 px-6 flex items-end justify-between pb-2 backdrop-blur-md z-20 sticky top-0 bg-white/80">
+                            <span class="text-[10px] font-semibold text-gray-900">9:41</span>
+                            <div class="flex gap-1.5 items-center">
+                                <div class="w-3 h-3 rounded-full opacity-20 bg-gray-900"></div>
+                                <div class="w-3 h-3 rounded-full opacity-20 bg-gray-900"></div>
+                                <div class="w-4 h-2.5 border rounded-[2px] relative overflow-hidden border-gray-300">
+                                    <div class="absolute left-0 top-0 bottom-0 w-[60%] bg-gray-900"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- App Header -->
+                        <div class="px-6 py-4 border-b flex items-center justify-between z-10 border-gray-50 bg-white">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full flex items-center justify-center bg-gray-100 text-gray-400">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left"><path d="m15 18-6-6 6-6"></path></svg>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-sm text-gray-900">Camille</div>
+                                    <div class="text-[10px] text-blue-500 font-medium">En ligne</div>
+                                </div>
+                            </div>
+                            <!-- Blurred Avatar Thumbnail -->
+                            <div class="w-10 h-10 rounded-full overflow-hidden border relative group cursor-pointer border-gray-100">
+                                <img src="https://images.unsplash.com/photo-1724525647065-f948fc102e68?w=100&amp;q=80" alt="Profile" class="w-full h-full object-cover blur-[2px] scale-110">
+                                <div class="absolute inset-0 flex items-center justify-center bg-black/10">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye-off drop-shadow-md text-white"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"></path><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"></path><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"></path><path d="m2 2 20 20"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Chat Area -->
+                        <div class="flex-1 p-6 flex flex-col gap-4 overflow-hidden relative bg-gray-50">
+                            <div class="text-center mb-4">
+                                <span class="text-[10px] font-medium uppercase tracking-widest text-gray-400">Aujourd'hui</span>
+                            </div>
+
+                            <!-- Message 1: Incoming Text -->
+                            <div class="flex items-end gap-3 opacity-0 animate-fade-in" style="animation-delay: 0.2s; animation-fill-mode: forwards;">
+                                <div class="w-8 h-8 rounded-full overflow-hidden shrink-0 blur-[1px] bg-gray-200">
+                                    <img src="https://images.unsplash.com/photo-1724525647065-f948fc102e68?w=100&amp;q=80" class="w-full h-full object-cover opacity-50">
+                                </div>
+                                <div class="px-4 py-3 rounded-2xl rounded-bl-none shadow-sm max-w-[80%] border bg-white border-gray-100">
+                                    <p class="text-sm text-gray-600">Salut ! J'ai vu que tu aimais aussi l'escalade, tu en fais souvent ?</p>
+                                </div>
+                            </div>
+
+                            <!-- Message 2: Incoming Voice -->
+                            <div class="flex items-end gap-3 opacity-0 animate-fade-in" style="animation-delay: 1.5s; animation-fill-mode: forwards;">
+                                <div class="w-8 h-8 rounded-full overflow-hidden shrink-0 blur-[1px] bg-gray-200">
+                                    <img src="https://images.unsplash.com/photo-1724525647065-f948fc102e68?w=100&amp;q=80" class="w-full h-full object-cover opacity-50">
+                                </div>
+                                <div class="p-3 rounded-2xl rounded-bl-none shadow-sm max-w-[85%] border flex items-center gap-3 bg-white border-gray-100">
+                                    <button class="w-8 h-8 rounded-full flex items-center justify-center transition-colors shrink-0 bg-gray-900 text-white hover:bg-gray-800">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none" class="ml-0.5"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                                    </button>
+                                    <div class="flex flex-col gap-1 w-32">
+                                        <div class="flex items-center gap-0.5 h-6">
+                                            <div class="w-1 h-2 rounded-full animate-[pulse_1s_ease-in-out_infinite] bg-gray-800"></div>
+                                            <div class="w-1 h-4 rounded-full animate-[pulse_1.2s_ease-in-out_infinite] bg-gray-800"></div>
+                                            <div class="w-1 h-3 rounded-full animate-[pulse_0.8s_ease-in-out_infinite] bg-gray-800"></div>
+                                            <div class="w-1 h-5 rounded-full bg-gray-300"></div>
+                                            <div class="w-1 h-3 rounded-full animate-[pulse_1.5s_ease-in-out_infinite] bg-gray-800"></div>
+                                            <div class="w-1 h-6 rounded-full animate-[pulse_1s_ease-in-out_infinite] bg-gray-800"></div>
+                                            <div class="w-1 h-3 rounded-full bg-gray-300"></div>
+                                            <div class="w-1 h-2 rounded-full bg-gray-300"></div>
+                                            <div class="w-1 h-4 rounded-full bg-gray-300"></div>
+                                            <div class="w-1 h-2 rounded-full bg-gray-200"></div>
+                                            <div class="w-1 h-2 rounded-full bg-gray-200"></div>
+                                        </div>
+                                    </div>
+                                    <span class="text-[10px] font-medium text-gray-400">0:14</span>
+                                </div>
+                            </div>
+
+                            <!-- Message 3: Outgoing Response -->
+                            <div class="flex items-end justify-end gap-3 opacity-0 animate-fade-in" style="animation-delay: 3s; animation-fill-mode: forwards;">
+                                <div class="px-4 py-3 rounded-2xl rounded-br-none shadow-sm max-w-[80%] bg-gray-900">
+                                    <p class="text-sm text-white">Carrément ! Je vais à Arkose tous les mardis soirs. Ta voix me dit quelque chose d'ailleurs...</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Typing Indicator -->
+                            <div class="flex items-end gap-3 opacity-0 animate-fade-in" style="animation-delay: 4.5s; animation-fill-mode: forwards;">
+                                <div class="w-8 h-8 rounded-full overflow-hidden shrink-0 blur-[1px] bg-gray-200">
+                                    <img src="https://images.unsplash.com/photo-1724525647065-f948fc102e68?w=100&amp;q=80" class="w-full h-full object-cover opacity-50">
+                                </div>
+                                <div class="px-3 py-4 rounded-2xl rounded-bl-none shadow-sm border w-16 flex items-center justify-center gap-1 bg-white border-gray-100">
+                                    <div class="w-1.5 h-1.5 rounded-full animate-bounce bg-gray-400"></div>
+                                    <div class="w-1.5 h-1.5 rounded-full animate-bounce delay-100 bg-gray-400"></div>
+                                    <div class="w-1.5 h-1.5 rounded-full animate-bounce delay-200 bg-gray-400"></div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Input Area -->
+                        <div class="p-4 border-t bg-white border-gray-100">
+                            <div class="flex items-center gap-3 rounded-full px-4 py-3 border bg-gray-50 border-gray-200">
+                                <button class="text-gray-400 hover:text-gray-600">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mic"><path d="M12 19v3"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><rect x="9" y="2" width="6" height="13" rx="3"></rect></svg>
+                                </button>
+                                <input type="text" placeholder="Écrire un message..." class="bg-transparent border-none focus:outline-none text-sm flex-1 placeholder:text-gray-400 text-gray-700">
+                                <button class="rounded-full p-1.5 w-8 h-8 flex items-center justify-center transition-colors bg-gray-900 text-white hover:bg-gray-800">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Home Indicator -->
+                        <div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 rounded-full z-20 bg-gray-900/20"></div>
+
+                    </div>
+                    
+                    <!-- Floating Notification (Outside Phone) -->
+                    <div class="absolute top-1/3 -right-16 backdrop-blur-md p-4 rounded-xl shadow-lg border w-48 opacity-0 animate-fade-in hidden lg:block bg-white/90 border-gray-100" style="animation-delay: 2s; animation-fill-mode: forwards;">
+                        <div class="flex items-center gap-3 mb-2">
+                             <div class="w-8 h-8 rounded-full flex items-center justify-center bg-blue-100 text-blue-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                             </div>
+                             <span class="text-xs font-semibold text-gray-800">Match Compatible</span>
+                        </div>
+                        <p class="text-[10px] text-gray-500 leading-tight">Vous partagez 3 passions et une valeur clé.</p>
+                    </div>
+
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+    <!-- Section 1: Le Constat (Grid) -->
+    <section id="manifesto" class="py-24 px-6 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16 md:w-2/3">
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tighter mb-6">Le dating moderne est devenu un marché.</h2>
+                <p class="text-xl text-gray-500 font-light leading-relaxed">
+                    Photos retouchées. Choix infinis. Conversations sans profondeur. Et pourtant, les rencontres authentiques n’ont jamais été aussi rares.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-3xl border shadow-sm hover:shadow-md transition-shadow bg-white border-gray-200">
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-6 border bg-gray-50 text-gray-900 border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="store" class="lucide lucide-store w-5 h-5"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"></path><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"></path><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-medium tracking-tight mb-3">Une vitrine physique</h3>
+                    <p class="text-base text-gray-500 leading-relaxed">On collectionne des visages comme des trophées. La personnalité devient un détail optionnel.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-8 rounded-3xl border shadow-sm hover:shadow-md transition-shadow bg-white border-gray-200">
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-6 border bg-gray-50 text-gray-900 border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle-2" class="lucide lucide-check-circle-2 w-5 h-5"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-medium tracking-tight mb-3">Un jeu de validation</h3>
+                    <p class="text-base text-gray-500 leading-relaxed">Le but n'est plus de rencontrer, mais de vérifier qu'on peut plaire. Une quête d'ego sans fin.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-8 rounded-3xl border shadow-sm hover:shadow-md transition-shadow bg-white border-gray-200">
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center mb-6 border bg-gray-50 text-gray-900 border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="eye-off" class="lucide lucide-eye-off w-5 h-5"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"></path><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"></path><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"></path><path d="m2 2 20 20"></path></svg>
+                    </div>
+                    <h3 class="text-lg font-medium tracking-tight mb-3">Comprendre avant de juger</h3>
+                    <p class="text-base text-gray-500 leading-relaxed">Notre réponse : Écouter avant de regarder. Le physique viendra plus tard. S’il doit venir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Product Concept (Bento Grid) -->
+    <section id="concept" class="py-24 px-6 border-y bg-gray-50 border-gray-200">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-semibold tracking-tighter mb-6">Et si on revenait à l’essentiel ?</h2>
+                <p class="text-xl text-gray-500 font-light">La voix avant le regard. Les valeurs avant l’apparence.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+                
+                <!-- Feature: Voice First (Large) -->
+                <div class="md:col-span-7 rounded-3xl p-10 border shadow-sm flex flex-col justify-between overflow-hidden relative group bg-white border-gray-200">
+                    <div class="relative z-10">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full mb-6 bg-gray-100">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mic" class="lucide lucide-mic w-3 h-3 text-slate-600"><path d="M12 19v3"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><rect x="9" y="2" width="6" height="13" rx="3"></rect></svg>
+                            <span class="text-xs font-medium uppercase tracking-wide text-gray-600">Voice First</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold tracking-tight mb-3">10 minutes pour ressentir</h3>
+                        <p class="text-lg text-gray-500 leading-relaxed max-w-md">
+                            Pas de chat interminable. Le premier contact est un appel vocal programmé. Sans image, sans pression.
+                        </p>
+                    </div>
+                    
+                    <!-- Custom UI: Audio Visualization -->
+                    <div class="mt-12 flex items-center gap-1.5 h-16 opacity-50 group-hover:opacity-100 transition-opacity duration-500">
+                        <div class="w-1.5 h-8 rounded-full animate-pulse bg-gray-800"></div>
+                        <div class="w-1.5 h-12 rounded-full bg-gray-400"></div>
+                        <div class="w-1.5 h-6 rounded-full bg-gray-300"></div>
+                        <div class="w-1.5 h-10 rounded-full animate-pulse delay-75 bg-gray-800"></div>
+                        <div class="w-1.5 h-14 rounded-full bg-gray-900"></div>
+                        <div class="w-1.5 h-8 rounded-full bg-gray-400"></div>
+                        <div class="w-1.5 h-4 rounded-full bg-gray-300"></div>
+                        <div class="w-1.5 h-12 rounded-full animate-pulse delay-150 bg-gray-800"></div>
+                        <div class="w-1.5 h-16 rounded-full bg-gray-900"></div>
+                        <div class="w-1.5 h-10 rounded-full bg-gray-400"></div>
+                        <div class="w-1.5 h-5 rounded-full bg-gray-300"></div>
+                        <div class="w-1.5 h-8 rounded-full animate-pulse bg-gray-800"></div>
+                    </div>
+                </div>
+
+                <!-- Feature: No Photo (Tall) -->
+                <div class="md:col-span-5 rounded-3xl p-10 shadow-sm flex flex-col relative overflow-hidden bg-gray-900 text-white">
+                    <div class="relative z-10">
+                         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border mb-6 bg-gray-800 border-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-x" class="lucide lucide-user-x w-3 h-3 text-slate-300"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="17" x2="22" y1="8" y2="13"></line><line x1="22" x2="17" y1="8" y2="13"></line></svg>
+                            <span class="text-xs font-medium uppercase tracking-wide text-gray-300">Blind Profile</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold tracking-tight mb-3">Profil sans photo</h3>
+                        <p class="text-lg leading-relaxed mb-8 text-gray-400">
+                            Qui tu es. Ce que tu construis. Ce que tu aimes faire quand personne ne regarde.
+                        </p>
+                    </div>
+                    
+                    <!-- Custom UI: Blurred Profile Card representation -->
+                    <div class="mt-auto backdrop-blur-xl border p-4 rounded-xl bg-gray-800/50 border-white/10">
+                        <div class="flex items-center gap-4 mb-3">
+                            <div class="w-12 h-12 rounded-full bg-gradient-to-br flex items-center justify-center text-xs from-gray-600 to-gray-800 text-white/50">?</div>
+                            <div>
+                                <div class="h-3 w-24 rounded-full mb-2 bg-white/20"></div>
+                                <div class="h-2 w-16 rounded-full bg-white/10"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                             <div class="h-2 w-full rounded-full bg-white/5"></div>
+                             <div class="h-2 w-2/3 rounded-full bg-white/5"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature: Matching Logic (Wide) -->
+                <div class="md:col-span-12 rounded-3xl p-10 border shadow-sm flex flex-col md:flex-row gap-10 items-center bg-white border-gray-200">
+                    <div class="flex-1">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full mb-6 bg-gray-100">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="git-merge" class="lucide lucide-git-merge w-3 h-3 text-slate-600"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M6 21V9a9 9 0 0 0 9 9"></path></svg>
+                            <span class="text-xs font-medium uppercase tracking-wide text-gray-600">Algorithme</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold tracking-tight mb-3">Déblocage progressif</h3>
+                        <p class="text-lg text-gray-500 leading-relaxed">
+                            Les éléments se dévoilent dans le temps. Profil textuel anonymisé, puis appel vocal, puis chat texte. La photo arrive en dernier, si l'envie est mutuelle.
+                        </p>
+                    </div>
+                    
+                    <!-- Custom UI: Progress Steps -->
+                    <div class="flex-1 w-full max-w-lg">
+                        <div class="space-y-6">
+                            <!-- Step 1 -->
+                            <div class="flex items-center gap-4">
+                                <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm font-medium bg-gray-900 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="file-text" class="lucide lucide-file-text w-4 h-4"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></div>
+                                <div class="flex-1 h-2 rounded-full overflow-hidden bg-gray-100">
+                                    <div class="h-full w-full bg-gray-900"></div>
+                                </div>
+                                <span class="text-sm font-medium text-gray-900">Texte</span>
+                            </div>
+                            <!-- Step 2 -->
+                            <div class="flex items-center gap-4">
+                                <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm font-medium bg-gray-900 text-white"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone" class="lucide lucide-phone w-4 h-4"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg></div>
+                                <div class="flex-1 h-2 rounded-full overflow-hidden bg-gray-100">
+                                    <div class="h-full w-full bg-gray-900"></div>
+                                </div>
+                                <span class="text-sm font-medium text-gray-900">Vocal</span>
+                            </div>
+                            <!-- Step 3 -->
+                            <div class="flex items-center gap-4">
+                                <div class="w-8 h-8 rounded-full border flex items-center justify-center text-sm font-medium bg-white border-gray-200 text-gray-400"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="image" class="lucide lucide-image w-4 h-4"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg></div>
+                                <div class="flex-1 h-2 rounded-full overflow-hidden bg-gray-100">
+                                    <div class="h-full w-1/3 border-r bg-gray-200 border-white"></div>
+                                </div>
+                                <span class="text-sm font-medium text-gray-400">Photo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Matching Score -->
+    <section id="matching" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="flex-1">
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tighter mb-6">Un matching qui a du sens.</h2>
+                <p class="text-xl text-gray-500 font-light leading-relaxed mb-8">
+                    Chaque rencontre est accompagnée d’un score clair, expliqué, transparent. Pas un chiffre vide, mais un indicateur de compatibilité réelle basé sur le rythme de vie, la vision de l'argent et les valeurs.
+                </p>
+                
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x-circle" class="lucide lucide-x-circle w-5 h-5 text-slate-300"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg>
+                        <span class="text-gray-500">Pas de matching sur l'apparence</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x-circle" class="lucide lucide-x-circle w-5 h-5 text-slate-300"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg>
+                        <span class="text-gray-500">Pas de "popularité"</span>
+                    </li>
+                     <li class="flex items-center gap-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle-2" class="lucide lucide-check-circle-2 w-5 h-5 text-emerald-600"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+                        <span class="font-medium text-gray-900">Compatibilité de rythme de vie</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Custom UI: The Match Score Card -->
+            <div class="w-full md:w-80 rounded-3xl p-6 border shadow-lg rotate-3 hover:rotate-0 transition-transform duration-500 bg-white border-gray-200">
+                <div class="flex justify-between items-start mb-8">
+                    <div>
+                        <div class="text-xs font-semibold uppercase tracking-wider mb-1 text-gray-400">Affinité</div>
+                        <div class="text-5xl font-semibold tracking-tighter text-gray-900">87%</div>
+                    </div>
+                    <div class="p-2 rounded-full border bg-gray-50 border-gray-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles w-5 h-5 text-slate-900"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                    </div>
+                </div>
+                
+                <div class="space-y-5">
+                    <!-- Progress Bar Custom UI -->
+                    <div>
+                        <div class="flex justify-between text-xs font-medium mb-2">
+                            <span class="text-gray-600">Valeurs</span>
+                            <span class="text-gray-900">Élevé</span>
+                        </div>
+                        <div class="h-1.5 w-full rounded-full bg-gray-100">
+                            <div class="h-full w-[90%] rounded-full bg-gray-900"></div>
+                        </div>
+                    </div>
+                    
+                     <div>
+                        <div class="flex justify-between text-xs font-medium mb-2">
+                            <span class="text-gray-600">Rythme de vie</span>
+                            <span class="text-gray-900">Compatible</span>
+                        </div>
+                        <div class="h-1.5 w-full rounded-full bg-gray-100">
+                            <div class="h-full bg-blue-500 w-[80%] rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-gray-100">
+                         <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 border rounded text-[10px] font-medium bg-gray-50 border-gray-200 text-gray-600">Ambition</span>
+                            <span class="px-2 py-1 border rounded text-[10px] font-medium bg-gray-50 border-gray-200 text-gray-600">Nature</span>
+                            <span class="px-2 py-1 border rounded text-[10px] font-medium bg-gray-50 border-gray-200 text-gray-600">Introverti</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Target Audience & Anti-Features -->
+    <section class="py-24 px-6 border-t bg-gray-50 border-gray-200">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16">
+            
+            <!-- For You If -->
+            <div class="">
+                <h3 class="text-xl font-semibold tracking-tight mb-8 flex items-center gap-2">
+                    <span class="w-6 h-6 rounded flex items-center justify-center bg-blue-100 text-blue-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-3.5 h-3.5"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                    Ce site est pour toi si :
+                </h3>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4 group">
+                        <div class="mt-1 w-1.5 h-1.5 rounded-full bg-blue-500 group-hover:scale-150 transition-transform"></div>
+                        <p class="text-lg leading-snug text-gray-600">Tu veux du sérieux, sans la pression habituelle.</p>
+                    </li>
+                    <li class="flex items-start gap-4 group">
+                        <div class="mt-1 w-1.5 h-1.5 rounded-full bg-blue-500 group-hover:scale-150 transition-transform"></div>
+                        <p class="text-lg leading-snug text-gray-600">Tu préfères les conversations profondes aux vitrines superficielles.</p>
+                    </li>
+                    <li class="flex items-start gap-4 group">
+                         <div class="mt-1 w-1.5 h-1.5 rounded-full bg-blue-500 group-hover:scale-150 transition-transform"></div>
+                        <p class="text-lg leading-snug text-gray-600">Tu crois que la voix dit plus qu’une photo retouchée.</p>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <!-- What We Refuse -->
+            <div>
+                 <h3 class="text-xl font-semibold tracking-tight mb-8 flex items-center gap-2">
+                    <span class="w-6 h-6 rounded flex items-center justify-center bg-pink-100 text-pink-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-3.5 h-3.5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span>
+                    Ce que nous refusons :
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="border p-5 rounded-xl text-center transition-colors cursor-default bg-white border-gray-200 hover:border-pink-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smartphone-nfc" class="lucide lucide-smartphone-nfc w-6 h-6 mx-auto mb-3 text-slate-400"><rect width="7" height="12" x="2" y="6" rx="1"></rect><path d="M13 8.32a7.43 7.43 0 0 1 0 7.36"></path><path d="M16.46 6.21a11.76 11.76 0 0 1 0 11.58"></path><path d="M19.91 4.1a15.91 15.91 0 0 1 .01 15.8"></path></svg>
+                        <span class="text-sm font-medium text-gray-700">Le swipe compulsif</span>
+                    </div>
+                    <div class="border p-5 rounded-xl text-center transition-colors cursor-default bg-white border-gray-200 hover:border-pink-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shopping-bag" class="lucide lucide-shopping-bag w-6 h-6 mx-auto mb-3 text-slate-400"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg>
+                        <span class="text-sm font-medium text-gray-700">Marchandisation</span>
+                    </div>
+                    <div class="border p-5 rounded-xl text-center transition-colors cursor-default bg-white border-gray-200 hover:border-pink-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="box" class="lucide lucide-box w-6 h-6 mx-auto mb-3 text-slate-400"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+                        <span class="text-sm font-medium text-gray-700">Algorithmes opaques</span>
+                    </div>
+                    <div class="border p-5 rounded-xl text-center transition-colors cursor-default bg-white border-gray-200 hover:border-pink-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-6 h-6 mx-auto mb-3 text-slate-400"><path d="M12 6v6l4 2"></path><circle cx="12" cy="12" r="10"></circle></svg>
+                        <span class="text-sm font-medium text-gray-700">Rencontres jetables</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer / CTA -->
+    <footer class="py-32 px-6 border-t text-center bg-white border-gray-100">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-semibold tracking-tighter mb-8 text-gray-900">
+                Moins de matchs.<br>Plus de vraies rencontres.
+            </h2>
+            <p class="text-lg text-gray-500 mb-10">
+                L’application est en cours de développement. Les places pour la bêta seront limitées pour garantir la qualité de la communauté.
+            </p>
+            
+            <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                <input type="email" placeholder="votre@email.com" class="flex-1 h-12 px-4 rounded-lg border focus:outline-none focus:ring-2 focus:ring-gray-900 focus:bg-white transition-all text-sm border-gray-200 bg-gray-50">
+                <button type="submit" class="h-12 px-6 font-medium rounded-lg transition-colors whitespace-nowrap bg-gray-900 text-white hover:bg-gray-800">
+                    Rejoindre la liste
+                </button>
+            </form>
+            
+            <div class="mt-16 pt-8 border-t flex flex-col md:flex-row justify-between items-center text-xs border-gray-100 text-gray-400">
+                <p>© 2024 Echo. Tous droits réservés.</p>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="transition-colors hover:text-gray-600">Confidentialité</a>
+                    <a href="#" class="transition-colors hover:text-gray-600">Conditions</a>
+                    <a href="#" class="transition-colors hover:text-gray-600">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body></html>
